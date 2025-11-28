@@ -75,15 +75,3 @@ Ejecutar esta aplicación frontend es extremadamente sencillo, ya que no requier
 
 ---
 
-## 📂 Estructura del Proyecto
-
-La estructura de archivos es mínima y limpia:
-
-FrontTalentoTechFinal2025/
-│
-├── index.html        # Página principal
-├── css/
-│   └── estilos.css   # Estilos personalizados
-├── js/
-│   └── app.js        # Lógica del CRUD
-└── README.md         # Documentación del proyecto
