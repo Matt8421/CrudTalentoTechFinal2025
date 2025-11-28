@@ -12,17 +12,20 @@
 
 ## 🎯 Descripción General
 
-Este repositorio contiene la **interfaz de usuario (frontend)** de una aplicación de gestión de inventario/artículos. Su principal función es interactuar con una **API RESTful** (que debe estar corriendo en `http://localhost:8080/api/articulos`) para manipular los datos de los artículos mediante una experiencia de usuario sencilla e intuitiva.
+Este proyecto corresponde al frontend de una aplicación de gestión de inventario.
+La interfaz se comunica con una API RESTful usando fetch() y permite administrar artículos de forma simple y rápida.
 
-El proyecto fue desarrollado como parte de la formación de **Talentotech Java**.
+Incluye:
 
-### Características Clave
+✔ Tabla dinámica con todos los artículos
 
-* **Listado (Read):** Muestra todos los artículos existentes en una tabla dinámica.
-* **Creación (Create):** Formulario para añadir nuevos artículos (Nombre y Precio).
-* **Edición (Update):** Carga los datos de un artículo seleccionado en el formulario para su modificación.
-* **Eliminación (Delete):** Borra permanentemente un artículo de la base de datos previa confirmación.
-* **UX:** Interfaz de usuario responsiva y moderna gracias a **Bootstrap 5**.
+✔ Formulario para crear nuevos
+
+✔ Opción de editar cualquiera
+
+✔ Eliminación con confirmación
+
+✔ UI moderna gracias a Bootstrap 5
 
 ---
 
@@ -30,7 +33,7 @@ El proyecto fue desarrollado como parte de la formación de **Talentotech Java**
 
 Este proyecto utiliza solo tecnologías de cliente (navegador):
 
-* **HTML5:** Estructura semántica del contenido.
+* **HTML5:** Estructura semántica.
 * **CSS3:** Estilos base.
 * **Bootstrap 5.0.2:** Framework para componentes de UI y diseño responsivo.
 * **JavaScript (ES6+):** Lógica del CRUD, manejo del DOM y comunicación asíncrona (usando `fetch()`) con el backend.
@@ -58,8 +61,8 @@ Ejecutar esta aplicación frontend es extremadamente sencillo, ya que no requier
 
 1.  **Clonar el Repositorio** (Si aplica):
     ```bash
-    git clone [URL_DE_TU_REPOSITORIO]
-    cd [nombre-del-repositorio]
+    git clone [https://github.com/Matt8421/FrontTalentoTechFinal2025]
+    cd [FrontTalentoTechFinal2025]
     ```
 
 2.  **Iniciar el Backend:**
@@ -75,3 +78,12 @@ Ejecutar esta aplicación frontend es extremadamente sencillo, ya que no requier
 ## 📂 Estructura del Proyecto
 
 La estructura de archivos es mínima y limpia:
+
+FrontTalentoTechFinal2025/
+│
+├── index.html        # Página principal
+├── css/
+│   └── estilos.css   # Estilos personalizados
+├── js/
+│   └── app.js        # Lógica del CRUD
+└── README.md         # Documentación del proyecto
